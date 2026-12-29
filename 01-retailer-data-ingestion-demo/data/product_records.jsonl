@@ -1,0 +1,3 @@
+{"retailer": "RetailerA", "sku": "DEMO-1001", "title": "Demo Desk Lamp", "price": 24.99, "currency": "USD", "url": "https://example.test/item/1001"}
+{"retailer": "RetailerB", "sku": "DEMO-2002", "title": "Demo Storage Bin", "price": 12.5, "currency": "USD", "url": "https://example.test/item/2002"}
+{"retailer": "RetailerC", "sku": "DEMO-3003", "title": "Demo Throw Pillow", "price": 18, "currency": "USD", "url": "https://example.test/item/3003"}

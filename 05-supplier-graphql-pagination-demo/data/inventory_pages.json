@@ -1,0 +1,33 @@
+{
+  "START": {
+    "pageInfo": {
+      "hasNextPage": true,
+      "endCursor": "CURSOR-B"
+    },
+    "edges": [
+      {
+        "part_number": "PART-001",
+        "available_quantity": 31,
+        "warehouse_code": "WH-DEMO-A"
+      },
+      {
+        "part_number": "PART-002",
+        "available_quantity": 8,
+        "warehouse_code": "WH-DEMO-A"
+      }
+    ]
+  },
+  "CURSOR-B": {
+    "pageInfo": {
+      "hasNextPage": false,
+      "endCursor": null
+    },
+    "edges": [
+      {
+        "part_number": "PART-003",
+        "available_quantity": 52,
+        "warehouse_code": "WH-DEMO-B"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "FIRST": {
+    "items": [
+      {
+        "product_id": "P-100",
+        "sku": "SKU-100",
+        "title": "Demo Mug",
+        "price": 9.5,
+        "currency": "USD",
+        "inventory_quantity": 42
+      },
+      {
+        "product_id": "P-101",
+        "sku": "SKU-101",
+        "title": "Demo Notebook",
+        "price": 6.25,
+        "currency": "USD",
+        "inventory_quantity": 100
+      }
+    ],
+    "has_next_page": true,
+    "end_cursor": "PAGE-2"
+  },
+  "PAGE-2": {
+    "items": [
+      {
+        "product_id": "P-102",
+        "sku": "SKU-102",
+        "title": "Demo Backpack",
+        "price": 32,
+        "currency": "USD",
+        "inventory_quantity": 15
+      }
+    ],
+    "has_next_page": false,
+    "end_cursor": null
+  }
+}
